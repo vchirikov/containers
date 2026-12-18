@@ -127,7 +127,7 @@ EOF
 
 ### install dotnet tools
 # renovate: datasource=nuget depName=dotnet-ef
-ARG DOTNET_TOOL_EF_VERSION=11.0.0
+ARG DOTNET_TOOL_EF_VERSION=11.0.1
 # renovate: datasource=nuget depName=nbgv
 ARG DOTNET_TOOL_NBGV_VERSION=3.10.91
 # renovate: datasource=nuget depName=nswag.consolecore
